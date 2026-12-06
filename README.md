@@ -35,4 +35,4 @@ https://er1123090.github.io/
 ## Content Notes
 
 - Source site: https://sites.google.com/view/minseo-eric-kim
-- CV source: https://sites.google.com/view/minseo-eric-kim/cv
+- CV source: https://drive.google.com/open?id=1IqsdAh_5WBhv52g4uN_0LfVrx_qsPWlR
